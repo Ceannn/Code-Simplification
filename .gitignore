@@ -4,3 +4,4 @@ __pycache__/
 outputs/
 .cache/
 *.ipynb_checkpoints/
+*.jsonl
